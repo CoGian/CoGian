@@ -5,380 +5,417 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Konstantinos Giantsios — Senior LLM/AI Engineer and PhD candidate in LLM serving at the University of Macedonia. Specializing in production AI systems, NLP, recommendation and search systems, LLM fine-tuning, model evaluation, low-latency inference, and agentic AI.">
     <meta name="author" content="Konstantinos Giantsios">
-    <meta name="theme-color" content="#0F172A">
+    <meta name="theme-color" content="#0B1120">
     <meta property="og:title" content="Konstantinos Giantsios — Senior LLM/AI Engineer">
     <meta property="og:description" content="Senior LLM/AI Engineer and PhD candidate in LLM serving specializing in production AI systems, NLP, recommendations, search, model evaluation, and agentic AI.">
+    <meta property="og:url" content="https://cogian.github.io/CoGian/">
+    <meta property="og:image" content="assets/images/profile.jpg">
     <meta property="og:type" content="website">
 
     <title>Konstantinos Giantsios — Senior LLM/AI Engineer</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+    <a href="#main" class="skip-link">Skip to main content</a>
 
     <nav class="nav" id="nav">
         <div class="nav-inner">
-            <a href="#" class="nav-logo">
-                <img src="assets/logo.svg" alt="Turtle Terminal Logo">
+            <a href="index.html" class="nav-logo">
+                <img src="assets/logo.svg" alt="Konstantinos Giantsios — Home" width="32" height="32">
+                <span>K. Giantsios</span>
             </a>
             <div class="nav-links" id="navLinks">
-                <a href="#about" class="nav-link">About</a>
                 <a href="#experience" class="nav-link">Experience</a>
                 <div class="nav-dropdown">
                     <a href="#projects" class="nav-link">Projects</a>
+                    <button type="button" class="nav-dropdown-toggle" aria-expanded="false" aria-label="Toggle projects menu">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                    </button>
                     <div class="nav-dropdown-menu">
                         <a href="projects/interpretable-multi-label-learning/" class="nav-dropdown-item">
-                            <span class="nav-dropdown-icon" style="background:rgba(129,140,248,0.12);">&#127942;</span>
+                            <svg class="nav-dropdown-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
                             Interpretable Multi-Label Learning
                         </a>
                         <a href="projects/toxic-comment-detection/" class="nav-dropdown-item">
-                            <span class="nav-dropdown-icon" style="background:rgba(56,189,248,0.12);">&#9889;</span>
+                            <svg class="nav-dropdown-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
                             Toxic Comment Detection
                         </a>
                         <a href="projects/keyword-extraction-with-greekBERT/" class="nav-dropdown-item">
-                            <span class="nav-dropdown-icon" style="background:rgba(52,211,153,0.12);">&#128300;</span>
+                            <svg class="nav-dropdown-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
                             GreekBERT Keyword Extraction
                         </a>
                         <a href="mininio/" class="nav-dropdown-item">
-                            <img src="mininio/assets/images/logo.png" alt="MININIO Logo" class="nav-dropdown-icon" loading="lazy">
+                            <img src="mininio/assets/images/logo.png" alt="" class="nav-dropdown-img" loading="lazy" width="20" height="20">
                             MININIO — Carb &amp; Insulin Calc
                         </a>
                     </div>
                 </div>
+                <a href="#education" class="nav-link">Education</a>
                 <a href="#skills" class="nav-link">Skills</a>
                 <a href="#cv" class="nav-link">CV</a>
             </div>
-            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+            <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
                 <span></span><span></span><span></span>
             </button>
         </div>
     </nav>
 
-    <header class="hero">
-        <div class="hero-bg"></div>
-        <div class="hero-content">
-            <img src="assets/images/profile.jpg" alt="Konstantinos Giantsios Avatar" class="hero-avatar">
-            <h1>Konstantinos Giantsios</h1>
-            <p class="hero-title">Senior LLM/AI Engineer &amp; PhD Candidate</p>
-            <p class="hero-tagline">LLM Serving &bull; Agentic AI &bull; NLP &bull; Search &amp; Recommendations</p>
-            <p class="hero-location">Thessaloniki, Greece</p>
-            <div class="hero-links">
-                <a href="https://github.com/CoGian" target="_blank" rel="noopener" class="hero-link" aria-label="GitHub">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-                    GitHub
-                </a>
-                <a href="https://www.linkedin.com/in/constantinos-giantsios/" target="_blank" rel="noopener" class="hero-link" aria-label="LinkedIn">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-                    LinkedIn
-                </a>
-                <a href="mailto:constantinos.giantsios@gmail.com" class="hero-link" aria-label="Personal Email">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 4-10 8L2 4"/></svg>
-                    constantinos.giantsios (at) gmail.com
-                </a>
-                <a href="mailto:k.giantsios@uom.edu.gr" class="hero-link" aria-label="University of Macedonia Email">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 4-10 8L2 4"/></svg>
-                    k.giantsios (at) uom.edu.gr
-                </a>
-            </div>
-        </div>
-        <div class="hero-scroll">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 19 5 12"/></svg>
-        </div>
-    </header>
+    <main id="main">
+        <header class="hero" id="about">
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-main">
+                        <h1>Konstantinos Giantsios</h1>
+                        <p class="hero-title">Senior LLM/AI Engineer &amp; PhD Candidate in LLM Serving &middot; Thessaloniki, Greece</p>
+                        <p class="hero-bio">Senior LLM/AI Engineer with 6+ years of industry experience across Omilia, Kaizen Gaming, and Atypon Systems (Wiley), and PhD candidate at the University of Macedonia. I design, evaluate, and serve production LLM judges, multi-agent copilots, hybrid search, and low-latency inference systems.</p>
 
-    <section class="section" id="about">
-        <div class="container">
-            <h2 class="section-title fade-in">About</h2>
-            <div class="about-card fade-in">
-                <p>Senior LLM/AI Engineer with 6+ years of industry experience and PhD candidate in Large Language Model (LLM) serving at the Department of Applied Informatics, University of Macedonia. Specializing in production AI systems, NLP, recommendation and search systems, LLM fine-tuning, model evaluation, low-latency inference, and agentic AI.</p>
-            </div>
-        </div>
-    </section>
-
-    <section class="section section-alt" id="experience">
-        <div class="container">
-            <h2 class="section-title fade-in">Experience</h2>
-            <div class="timeline">
-                <div class="timeline-item fade-in">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-card">
-                        <div class="timeline-header">
-                            <div style="display: flex; align-items: center; gap: 0.75rem;">
-                                <img src="assets/images/logo_omilia.png" alt="Omilia" class="org-logo" loading="lazy">
-                                <h3>Omilia</h3>
-                            </div>
-                            <span class="timeline-meta">Thessaloniki, GR &middot; 08/2026 &ndash; Present</span>
+                        <div class="hero-actions">
+                            <a href="assets/docs/CV_GIANTSIOS.pdf" class="btn btn-primary" download>
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                                Download CV (PDF)
+                            </a>
+                            <a href="https://github.com/CoGian" target="_blank" rel="noopener" class="btn btn-outline">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                                GitHub
+                            </a>
+                            <a href="https://www.linkedin.com/in/constantinos-giantsios/" target="_blank" rel="noopener" class="btn btn-outline">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                                LinkedIn
+                            </a>
                         </div>
-                        <p class="timeline-role">Senior LLM Engineer</p>
-                        <div class="timeline-tech">Python &middot; Hugging Face &middot; Docker &middot; FastAPI &middot; Amazon Web Services (AWS) &middot; Redis &middot; vLLM &middot; PyTorch &middot; MLflow</div>
-                        <ul>
-                            <li>Designed a policy-evaluation framework for conversational agents, auditing false positives to refine evaluation criteria and improve judge reliability.</li>
-                            <li>Instrumented supervised fine-tuning of LLMs with TRL and MLflow throughput metrics to track training efficiency, improving training times using opt-in compilation strategies.</li>
-                            <li>Designed a self-hosted Decision Model (System-1) judge covering catalogue and contract rubrics, gold-set cut-off tuning, and user-defined policies &mdash; <strong>running 2.3x faster while using roughly a quarter of the GPU time</strong> versus LLM judges.</li>
-                        </ul>
-                    </div>
-                </div>
 
-                <div class="timeline-item fade-in">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-card">
-                        <div class="timeline-header">
-                            <div style="display: flex; align-items: center; gap: 0.75rem;">
-                                <img src="assets/images/logo_kaizen.png" alt="Kaizen Gaming" class="org-logo" loading="lazy">
-                                <h3>Kaizen Gaming</h3>
-                            </div>
-                            <span class="timeline-meta">Thessaloniki, GR &middot; 05/2025 &ndash; 08/2026</span>
+                        <div class="hero-contact">
+                            <a href="mailto:constantinos.giantsios@gmail.com" class="contact-link">
+                                <span class="contact-label">Work / Consulting:</span>
+                                <span class="contact-addr">constantinos.giantsios (at) gmail.com</span>
+                            </a>
+                            <a href="mailto:k.giantsios@uom.edu.gr" class="contact-link">
+                                <span class="contact-label">Academic:</span>
+                                <span class="contact-addr">k.giantsios (at) uom.edu.gr</span>
+                            </a>
                         </div>
-                        <p class="timeline-role">Machine Learning Engineer</p>
-                        <div class="timeline-tech">Python &middot; Apache Spark/PySpark &middot; Hugging Face &middot; Neo4j &middot; Docker &middot; FastAPI &middot; Microsoft Azure &middot; Redis &middot; Databricks &middot; LangChain &middot; LangGraph &middot; LangSmith</div>
-                        <ul>
-                            <li>Engineered data pipelines with Spark and Databricks on Azure, powering an agentic AI chatbot for customer experience analysis.</li>
-                            <li>Co-designed and implemented a multi-agent sports betting Copilot with Python, LangChain, and LangGraph &mdash; <strong>achieving 35% (D7) Retention and 30% Add-to-Betslip conversion rate.</strong></li>
-                            <li>Deployed agentic AI solutions as scalable RESTful APIs with FastAPI, Docker, and Redis for low-latency production serving.</li>
-                            <li>Built comprehensive LLM evaluation frameworks using LangSmith and RAGAS for continuous monitoring and reliability.</li>
-                            <li>Built an automated topic modeling pipeline to analyse Copilot conversations, surfacing emerging trends, hot topics, and recurring user issues.</li>
-                        </ul>
+                    </div>
+
+                    <div class="hero-portrait-wrap">
+                        <img src="assets/images/profile.jpg" alt="Konstantinos Giantsios" class="hero-avatar" width="148" height="148">
                     </div>
                 </div>
 
-                <div class="timeline-item fade-in">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-card">
-                        <div class="timeline-header">
-                            <div style="display: flex; align-items: center; gap: 0.75rem;">
-                                <img src="assets/images/logo_atypon.png" alt="Atypon Systems" class="org-logo" loading="lazy">
-                                <h3>Atypon Systems (Wiley)</h3>
+                <div class="highlights-strip">
+                    <div class="highlight-item">
+                        <div class="highlight-val">6+ years</div>
+                        <div class="highlight-label">Production LLM, NLP, hybrid search &amp; agentic AI systems</div>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="highlight-val">PhD Candidate</div>
+                        <div class="highlight-label">LLM serving &amp; low-latency inference, University of Macedonia</div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <section class="section section-alt" id="experience">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Experience</h2>
+                    <p>Production ML, LLM serving, and agentic systems across industry and consulting.</p>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card">
+                            <div class="timeline-aside">
+                                <div class="timeline-org">
+                                    <span class="logo-badge"><img src="assets/images/logo_omilia.png" alt="Omilia" loading="lazy" width="24" height="24"></span>
+                                    <h3>Omilia</h3>
+                                </div>
+                                <p class="timeline-role">Senior LLM Engineer</p>
+                                <span class="timeline-meta">Thessaloniki, GR &middot; 08/2026 &ndash; Present</span>
                             </div>
-                            <span class="timeline-meta">Thessaloniki, GR &middot; 06/2020 &ndash; 05/2025</span>
-                        </div>
-                        <p class="timeline-role">Machine Learning Engineer</p>
-                        <div class="timeline-tech">Python &middot; Java &middot; PyTorch &middot; TensorFlow 2.0 &middot; Apache Spark &middot; Apache Beam &middot; Hugging Face &middot; PostgreSQL &middot; MongoDB &middot; MySQL &middot; Elasticsearch &middot; MLflow &middot; ONNX &middot; Docker &middot; Flask &middot; FastAPI &middot; GCP &middot; NVIDIA Triton &middot; Redis &middot; PubSub &middot; Dataflow &middot; LangChain &middot; LangGraph &middot; LlamaIndex</div>
-                        <ul>
-                            <li>Architected hybrid retrieval (Elasticsearch + LLMs via LangChain), fine-tuning bi-encoders (MiniLM) &mdash; <strong>boosting article CTR by 100% and search CTR by 20%.</strong></li>
-                            <li>Developed automated tagging with Transformers &mdash; <strong>30% increase in SSR, 90% reduction in manual tagging time.</strong></li>
-                            <li>Orchestrated model serving with NVIDIA Triton, ONNX quantization, and optimized document processing for scalable inference.</li>
-                            <li>Built real-time user profiling from streaming events &mdash; <strong>300% increase in registrations, 200% increase in authenticated sessions.</strong></li>
-                            <li>Created embedding retrieval evaluation pipelines (SciRepEval, BEIR) and LLM faithfulness measurement with RAGAS.</li>
-                        </ul>
-                    </div>
-                </div>
-
-                <div class="timeline-item fade-in">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-card">
-                        <div class="timeline-header">
-                            <div style="display: flex; align-items: center; gap: 0.75rem;">
-                                <span style="width:32px;height:32px;border-radius:6px;display:flex;align-items:center;justify-content:center;background:var(--surface);font-size:1.3rem;flex-shrink:0;">&#128188;</span>
-                                <h3>Independent Consultant</h3>
+                            <div class="timeline-body">
+                                <ul>
+                                    <li>Designed a policy-evaluation framework for conversational agents, auditing false positives to refine evaluation criteria and improve judge reliability.</li>
+                                    <li>Instrumented supervised fine-tuning of LLMs with TRL and MLflow throughput metrics to track training efficiency, improving training times using opt-in compilation strategies.</li>
+                                    <li>Designed a self-hosted Decision Model (System-1) judge covering catalogue and contract rubrics, gold-set cut-off tuning, and user-defined policies &mdash; <strong>running 2.3x faster while using roughly a quarter of the GPU time</strong> versus LLM judges.</li>
+                                </ul>
+                                <div class="timeline-tech">Python &middot; Hugging Face &middot; Docker &middot; FastAPI &middot; AWS &middot; Redis &middot; vLLM &middot; PyTorch &middot; MLflow</div>
                             </div>
-                            <span class="timeline-meta">Thessaloniki, GR &middot; 04/2023 &ndash; 09/2023</span>
                         </div>
-                        <p class="timeline-role">Machine Learning / Data Engineer (Part-time)</p>
-                        <div class="timeline-tech">Python &middot; PyTorch &middot; Apache Spark &middot; Hugging Face &middot; OpenAI &middot; Elasticsearch &middot; Docker &middot; FastAPI &middot; OpenCV &middot; Pinecone</div>
-                        <ul>
-                            <li>Built a RAG architecture with Elasticsearch for hybrid search of influencer profiles for targeted brand campaigns.</li>
-                            <li>Created an automated prompt engineering pipeline using OpenAI APIs and Hugging Face for domain-specific content generation.</li>
-                            <li>Designed an end-to-end computer vision system for professional headshot generation with PyTorch and OpenCV.</li>
-                        </ul>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card">
+                            <div class="timeline-aside">
+                                <div class="timeline-org">
+                                    <span class="logo-badge"><img src="assets/images/logo_kaizen.png" alt="Kaizen Gaming" loading="lazy" width="24" height="24"></span>
+                                    <h3>Kaizen Gaming</h3>
+                                </div>
+                                <p class="timeline-role">Machine Learning Engineer</p>
+                                <span class="timeline-meta">Thessaloniki, GR &middot; 05/2025 &ndash; 08/2026</span>
+                            </div>
+                            <div class="timeline-body">
+                                <ul>
+                                    <li>Engineered data pipelines with Spark and Databricks on Azure, powering an agentic AI chatbot for customer experience analysis.</li>
+                                    <li>Co-designed and implemented a multi-agent sports betting Copilot with Python, LangChain, and LangGraph &mdash; <strong>achieving 35% (D7) Retention and 30% Add-to-Betslip conversion rate.</strong></li>
+                                    <li>Deployed agentic AI solutions as scalable RESTful APIs with FastAPI, Docker, and Redis for low-latency production serving.</li>
+                                    <li>Built comprehensive LLM evaluation frameworks using LangSmith and RAGAS for continuous monitoring and reliability.</li>
+                                    <li>Built an automated topic modeling pipeline to analyse Copilot conversations, surfacing emerging trends, hot topics, and recurring user issues.</li>
+                                </ul>
+                                <div class="timeline-tech">Python &middot; PySpark &middot; Hugging Face &middot; Neo4j &middot; Docker &middot; FastAPI &middot; Azure &middot; Redis &middot; Databricks &middot; LangChain &middot; LangGraph &middot; LangSmith</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card">
+                            <div class="timeline-aside">
+                                <div class="timeline-org">
+                                    <span class="logo-badge"><img src="assets/images/logo_atypon.png" alt="Atypon Systems" loading="lazy" width="24" height="24"></span>
+                                    <h3>Atypon Systems (Wiley)</h3>
+                                </div>
+                                <p class="timeline-role">Machine Learning Engineer</p>
+                                <span class="timeline-meta">Thessaloniki, GR &middot; 06/2020 &ndash; 05/2025</span>
+                            </div>
+                            <div class="timeline-body">
+                                <ul>
+                                    <li>Architected hybrid retrieval (Elasticsearch + LLMs via LangChain), fine-tuning bi-encoders (MiniLM) &mdash; <strong>boosting article CTR by 100% and search CTR by 20%.</strong></li>
+                                    <li>Developed automated tagging with Transformers &mdash; <strong>30% increase in SSR, 90% reduction in manual tagging time.</strong></li>
+                                    <li>Orchestrated model serving with NVIDIA Triton, ONNX quantization, and optimized document processing for scalable inference.</li>
+                                    <li>Built real-time user profiling from streaming events &mdash; <strong>300% increase in registrations, 200% increase in authenticated sessions.</strong></li>
+                                    <li>Created embedding retrieval evaluation pipelines (SciRepEval, BEIR) and LLM faithfulness measurement with RAGAS.</li>
+                                </ul>
+                                <div class="timeline-tech">Python &middot; Java &middot; PyTorch &middot; TensorFlow &middot; Spark &middot; Beam &middot; Hugging Face &middot; Elasticsearch &middot; NVIDIA Triton &middot; ONNX &middot; MLflow &middot; GCP &middot; Redis &middot; LangChain &middot; LangGraph &middot; LlamaIndex</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-card">
+                            <div class="timeline-aside">
+                                <div class="timeline-org">
+                                    <span class="logo-align" aria-hidden="true">
+                                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg>
+                                    </span>
+                                    <h3>Independent Consultant</h3>
+                                </div>
+                                <p class="timeline-role">Machine Learning / Data Engineer (Part-time)</p>
+                                <span class="timeline-meta">Thessaloniki, GR &middot; 04/2023 &ndash; 09/2023</span>
+                            </div>
+                            <div class="timeline-body">
+                                <ul>
+                                    <li>Built a RAG architecture with Elasticsearch for hybrid search of influencer profiles for targeted brand campaigns.</li>
+                                    <li>Created an automated prompt engineering pipeline using OpenAI APIs and Hugging Face for domain-specific content generation.</li>
+                                    <li>Designed an end-to-end computer vision system for professional headshot generation with PyTorch and OpenCV.</li>
+                                </ul>
+                                <div class="timeline-tech">Python &middot; PyTorch &middot; Spark &middot; Hugging Face &middot; OpenAI &middot; Elasticsearch &middot; Docker &middot; FastAPI &middot; OpenCV &middot; Pinecone</div>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section class="section" id="education">
-        <div class="container">
-            <h2 class="section-title fade-in">Education</h2>
-            <div class="edu-grid">
-                <div class="edu-card edu-card-featured fade-in">
-                    <img src="assets/images/logo_uom.webp" alt="University of Macedonia" class="edu-logo" loading="lazy" style="width:56px; height:56px;">
-                    <h3>PhD Candidate in Large Language Model (LLM) Serving</h3>
-                    <p class="edu-school">Department of Applied Informatics, University of Macedonia</p>
-                    <p class="edu-meta">12/2026 &ndash; Present</p>
-                    <p class="edu-thesis">Research Interests: LLM serving, low-latency model inference, LLM fine-tuning, LLM evaluation, agentic AI, and retrieval-augmented generation (RAG).</p>
+        <section class="section" id="projects">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Projects</h2>
+                    <p>Research write-ups and shipped software across NLP, explainability, and mobile.</p>
                 </div>
-                <div class="edu-card fade-in">
-                    <img src="assets/images/logo_auth.png" alt="Aristotle University" class="edu-logo" loading="lazy">
-                    <h3>MSc Data and Web Science</h3>
-                    <p class="edu-school">Aristotle University of Thessaloniki</p>
-                    <p class="edu-meta">09/2020 &ndash; 06/2022 &middot; GPA: 9.5/10.0</p>
-                    <p class="edu-thesis">Thesis: <a href="https://ikee.lib.auth.gr/record/341020/?ln=en" target="_blank" rel="noopener">Interpretable Multi-Label Learning in Biomedical Texts</a> &mdash; Grade: 9.5/10.0</p>
-                </div>
-                <div class="edu-card fade-in">
-                    <img src="assets/images/logo_uom.webp" alt="University of Macedonia" class="edu-logo" loading="lazy" style="width:56px; height:56px;">
-                    <h3>BSc Applied Informatics</h3>
-                    <p class="edu-school">University of Macedonia</p>
-                    <p class="edu-meta">09/2016 &ndash; 09/2020 &middot; GPA: 8.4/10.0 (top 9%)</p>
-                    <p class="edu-thesis">Thesis: Detecting Toxic Comments and Minimising Unintentional Prejudice Using Neural Networks &mdash; Grade: 10.0/10.0</p>
+                <div class="projects-grid">
+                    <a href="projects/interpretable-multi-label-learning/" class="project-card">
+                        <div class="project-meta">
+                            <span class="project-kind">MSc Thesis &middot; AUTh</span>
+                            <span class="project-metric">0.7421 F1</span>
+                        </div>
+                        <h3>Interpretable Multi-Label Learning</h3>
+                        <p>Proposing interpretability techniques (IG, LRP, raw attention) for BERT-based multi-label classification of biomedical texts, with redesigned evaluation metrics for sentence-level explanations.</p>
+                        <div class="project-tags">
+                            <span>Python</span><span>BERT</span><span>XAI</span><span>PyTorch</span>
+                        </div>
+                        <span class="project-link">Read case study &rarr;</span>
+                    </a>
+
+                    <a href="projects/toxic-comment-detection/" class="project-card">
+                        <div class="project-meta">
+                            <span class="project-kind">BSc Thesis &middot; Kaggle</span>
+                            <span class="project-metric">Top 6% &middot; 0.94233 AUC</span>
+                        </div>
+                        <h3>Toxic Comment Detection</h3>
+                        <p>Investigating 16 neural architectures (LSTM, GRU, CNN, BERT, RoBERTa, GPT-2) with ensemble learning for toxicity classification, ranking top 6% on Kaggle's Jigsaw competition.</p>
+                        <div class="project-tags">
+                            <span>Python</span><span>TensorFlow</span><span>NLP</span><span>Ensemble</span>
+                        </div>
+                        <span class="project-link">Read case study &rarr;</span>
+                    </a>
+
+                    <a href="projects/keyword-extraction-with-greekBERT/" class="project-card">
+                        <div class="project-meta">
+                            <span class="project-kind">Biomedical NLP</span>
+                            <span class="project-metric">38.5% F1@5</span>
+                        </div>
+                        <h3>GreekBERT Keyword Extraction</h3>
+                        <p>Unsupervised keyword extraction from Greek biomedical text using fine-tuned BERT with a diversity ranking mechanism, including a novel scraped Greek biomedical dataset.</p>
+                        <div class="project-tags">
+                            <span>Python</span><span>BERT</span><span>NLP</span><span>spaCy</span>
+                        </div>
+                        <span class="project-link">Read case study &rarr;</span>
+                    </a>
+
+                    <a href="mininio/" class="project-card">
+                        <div class="project-meta">
+                            <span class="project-kind">Android App</span>
+                            <span class="project-metric">1,070 foods &middot; 10 languages</span>
+                        </div>
+                        <div class="project-app-head">
+                            <img src="mininio/assets/images/logo.png" alt="MININIO Logo" class="project-app-logo" loading="lazy" width="36" height="36">
+                            <h3>MININIO — Carb &amp; Insulin Calc</h3>
+                        </div>
+                        <p>A private, offline Android carbohydrate calculator for diabetes management with custom insulin ratio math, 1,070 foods across 10 languages.</p>
+                        <div class="project-tags">
+                            <span>Kotlin</span><span>Android</span><span>Jetpack Compose</span>
+                        </div>
+                        <span class="project-link">View landing page &rarr;</span>
+                    </a>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section class="section section-alt" id="projects">
-        <div class="container">
-            <h2 class="section-title fade-in">Projects</h2>
-            <div class="projects-grid">
-                <a href="projects/interpretable-multi-label-learning/" class="project-card fade-in">
-                    <div class="project-icon" style="background:rgba(129,140,248,0.12);">&#127942;</div>
-                    <h3>Interpretable Multi-Label Learning</h3>
-                    <p>Proposing interpretability techniques (IG, LRP, raw attention) for BERT-based multi-label classification of biomedical texts, with redesigned evaluation metrics for sentence-level explanations.</p>
-                    <img src="assets/images/thumbnails/thumb-interpretable.png" alt="Interpretable Multi-Label Learning" class="project-thumbnail" loading="lazy">
-                    <div class="project-tags">
-                        <span>Python</span><span>BERT</span><span>XAI</span><span>PyTorch</span>
-                    </div>
-                    <span class="project-link">View project page &rarr;</span>
-                </a>
-
-                <a href="projects/toxic-comment-detection/" class="project-card fade-in">
-                    <div class="project-icon" style="background:rgba(56,189,248,0.12);">&#9889;</div>
-                    <h3>Toxic Comment Detection</h3>
-                    <p>Investigating 16 neural architectures (LSTM, GRU, CNN, BERT, RoBERTa, GPT-2) with ensemble learning for toxicity classification, ranking top 6% on Kaggle's Jigsaw competition.</p>
-                    <img src="assets/images/thumbnails/thumb-toxic.png" alt="Toxic Comment Detection" class="project-thumbnail" loading="lazy">
-                    <div class="project-tags">
-                        <span>Python</span><span>TensorFlow</span><span>NLP</span><span>Ensemble</span>
-                    </div>
-                    <span class="project-link">View project page &rarr;</span>
-                </a>
-
-                <a href="projects/keyword-extraction-with-greekBERT/" class="project-card fade-in">
-                    <div class="project-icon" style="background:rgba(52,211,153,0.12);">&#128300;</div>
-                    <h3>GreekBERT Keyword Extraction</h3>
-                    <p>Unsupervised keyword extraction from Greek biomedical text using fine-tuned BERT with a diversity ranking mechanism, including a novel scraped Greek biomedical dataset.</p>
-                    <img src="assets/images/thumbnails/thumb-greekbert.png" alt="GreekBERT Keyword Extraction" class="project-thumbnail" loading="lazy">
-                    <div class="project-tags">
-                        <span>Python</span><span>BERT</span><span>NLP</span><span>spaCy</span>
-                    </div>
-                    <span class="project-link">View project page &rarr;</span>
-                </a>
-
-                <a href="mininio/" class="project-card fade-in">
-                    <img src="mininio/assets/images/logo.png" alt="MININIO Logo" class="project-icon" loading="lazy">
-                    <h3>MININIO — Carb &amp; Insulin Calc</h3>
-                    <p>A private, offline Android carbohydrate calculator for diabetes management with custom insulin ratio math, 1,070 foods across 10 languages.</p>
-                    <img src="assets/images/thumbnails/thumb-mininio.png" alt="MININIO App" class="project-thumbnail" loading="lazy">
-                    <div class="project-tags">
-                        <span>Kotlin</span><span>Android</span><span>Jetpack Compose</span>
-                    </div>
-                    <span class="project-link">View landing page &rarr;</span>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <section class="section" id="skills">
-        <div class="container">
-            <h2 class="section-title fade-in">Skills</h2>
-            <div class="skills-grid">
-                <div class="skill-group fade-in">
-                    <h4>Languages</h4>
-                    <div class="skill-tags">
-                        <span>Python</span><span>Java</span><span>Scala</span>
-                    </div>
+        <section class="section section-alt" id="education">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Education</h2>
+                    <p>Doctoral research in LLM serving alongside MSc and BSc degrees in informatics and data science.</p>
                 </div>
-                <div class="skill-group fade-in">
-                    <h4>ML &amp; AI</h4>
-                    <div class="skill-tags">
-                        <span>PyTorch</span><span>TensorFlow 2.0</span><span>Hugging Face</span><span>scikit-learn</span><span>spaCy</span><span>LLMs</span><span>Transformers</span><span>Prompt Engineering</span><span>Agentic AI</span>
+                <div class="edu-grid">
+                    <div class="edu-card edu-card-featured">
+                        <div class="edu-featured-head">
+                            <span class="edu-logo-badge"><img src="assets/images/logo_uom.webp" alt="University of Macedonia" loading="lazy" width="34" height="34"></span>
+                            <h3>PhD Candidate in Large Language Model (LLM) Serving</h3>
+                            <p class="edu-school">Department of Applied Informatics, University of Macedonia</p>
+                            <p class="edu-meta">12/2026 &ndash; Present</p>
+                        </div>
+                        <p class="edu-thesis">Research Interests: LLM serving, low-latency inference, model fine-tuning and evaluation, agentic AI, and information retrieval.</p>
                     </div>
-                </div>
-                <div class="skill-group fade-in">
-                    <h4>Agentic &amp; LLM Frameworks</h4>
-                    <div class="skill-tags">
-                        <span>LangChain</span><span>LangGraph</span><span>LlamaIndex</span><span>LangSmith</span><span>Langfuse</span><span>RAGAS</span><span>TRL</span>
+                    <div class="edu-card">
+                        <span class="edu-logo-badge"><img src="assets/images/logo_auth.png" alt="Aristotle University of Thessaloniki" loading="lazy" width="34" height="34"></span>
+                        <h3>MSc Data and Web Science</h3>
+                        <p class="edu-school">Aristotle University of Thessaloniki</p>
+                        <p class="edu-meta">09/2020 &ndash; 06/2022 &middot; GPA: 9.5/10.0</p>
+                        <p class="edu-thesis">Thesis: <a href="projects/interpretable-multi-label-learning/">Interpretable Multi-Label Learning in Biomedical Texts</a> &mdash; Grade: 9.5/10.0 (<a href="https://ikee.lib.auth.gr/record/341020/?ln=en" target="_blank" rel="noopener">AUTh archive</a>)</p>
                     </div>
-                </div>
-                <div class="skill-group fade-in">
-                    <h4>Data &amp; Streaming</h4>
-                    <div class="skill-tags">
-                        <span>Apache Spark</span><span>Apache Beam</span><span>PubSub</span><span>Dataflow</span><span>Databricks</span>
-                    </div>
-                </div>
-                <div class="skill-group fade-in">
-                    <h4>Databases &amp; Search</h4>
-                    <div class="skill-tags">
-                        <span>PostgreSQL</span><span>MongoDB</span><span>MySQL</span><span>Elasticsearch</span><span>Neo4j</span><span>Redis</span><span>Pinecone</span>
-                    </div>
-                </div>
-                <div class="skill-group fade-in">
-                    <h4>MLOps &amp; Infra</h4>
-                    <div class="skill-tags">
-                        <span>Docker</span><span>FastAPI</span><span>Flask</span><span>MLflow</span><span>ONNX</span><span>NVIDIA Triton</span><span>vLLM</span><span>OpenCV</span><span>Apache JMeter</span><span>CI/CD</span>
-                    </div>
-                </div>
-                <div class="skill-group fade-in">
-                    <h4>Cloud</h4>
-                    <div class="skill-tags">
-                        <span>GCP</span><span>Microsoft Azure</span><span>AWS</span>
+                    <div class="edu-card">
+                        <span class="edu-logo-badge"><img src="assets/images/logo_uom.webp" alt="University of Macedonia" loading="lazy" width="34" height="34"></span>
+                        <h3>BSc Applied Informatics</h3>
+                        <p class="edu-school">University of Macedonia</p>
+                        <p class="edu-meta">09/2016 &ndash; 09/2020 &middot; GPA: 8.4/10.0 (top 9%)</p>
+                        <p class="edu-thesis">Thesis: <a href="projects/toxic-comment-detection/">Detecting Toxic Comments and Minimising Unintentional Prejudice Using Neural Networks</a> &mdash; Grade: 10.0/10.0</p>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section class="section section-alt" id="achievements">
-        <div class="container">
-            <h2 class="section-title fade-in">Achievements &amp; Certifications</h2>
-            <div class="achievements-list fade-in">
-                <div class="achievement-item">
-                    <span class="achievement-icon">&#127942;</span>
-                    <span><strong>Google Hash Code:</strong> 2nd place among 12 UoM teams, top 20% overall in Greece.</span>
+        <section class="section" id="skills">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Skills</h2>
+                    <p>Core engineering stack grouped by systems domain.</p>
                 </div>
-                <div class="achievement-item">
-                    <span class="achievement-icon">&#127919;</span>
-                    <span><strong>Kaggle Competition:</strong> Top 6% worldwide in Jigsaw Unintended Bias in Toxicity Classification.</span>
-                </div>
-                <div class="achievement-item">
-                    <span class="achievement-icon">&#127894;</span>
-                    <span><strong>Agentic AI MOOC (Legendary Tier)</strong> &mdash; UC Berkeley, Center for Responsible Decentralized Intelligence, Fall 2025.</span>
-                </div>
-                <div class="achievement-item">
-                    <span class="achievement-icon">&#128218;</span>
-                    <span><strong>Machine Learning in Production</strong> &mdash; DeepLearning.AI via Coursera, May 2023.</span>
-                </div>
-                <div class="achievement-item">
-                    <span class="achievement-icon">&#127891;</span>
-                    <span><strong>Deep Learning Specialization</strong> (5 courses) &mdash; DeepLearning.AI via Coursera, Oct 2020.</span>
-                </div>
-                <div class="achievement-item">
-                    <span class="achievement-icon">&#127979;</span>
-                    <span><strong>Machine Learning</strong> &mdash; Stanford University via Coursera, Nov 2019.</span>
+                <div class="skills-matrix">
+                    <div class="skills-row">
+                        <h3>LLM Serving &amp; MLOps</h3>
+                        <p>vLLM, NVIDIA Triton, ONNX, Docker, FastAPI, Flask, MLflow, Apache JMeter, CI/CD, AWS, GCP, Microsoft Azure</p>
+                    </div>
+                    <div class="skills-row">
+                        <h3>Agentic AI, Fine-Tuning &amp; Eval</h3>
+                        <p>LangChain, LangGraph, LlamaIndex, LangSmith, Langfuse, RAGAS, TRL, Prompt Engineering, Agentic AI</p>
+                    </div>
+                    <div class="skills-row">
+                        <h3>ML, NLP &amp; Retrieval</h3>
+                        <p>PyTorch, TensorFlow 2.0, Hugging Face, Transformers, scikit-learn, spaCy, OpenCV, Elasticsearch, Neo4j, Pinecone</p>
+                    </div>
+                    <div class="skills-row">
+                        <h3>Languages, Data &amp; Storage</h3>
+                        <p>Python, Java, Scala, Apache Spark, Apache Beam, Databricks, PubSub, Dataflow, PostgreSQL, MongoDB, MySQL, Redis</p>
+                    </div>
                 </div>
             </div>
-            <div class="languages fade-in">
-                <h4>Languages</h4>
-                <p><strong>Greek:</strong> Native &middot; <strong>English:</strong> C2 / Proficient</p>
-            </div>
-        </div>
-    </section>
+        </section>
 
-    <section class="section cv-section" id="cv">
-        <div class="container">
-            <h2 class="section-title fade-in">Download CV</h2>
-            <div class="cv-card fade-in">
-                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="12" x2="12" y2="18"/><polyline points="9 15 12 18 15 15"/></svg>
-                <p>Full CV available for download:</p>
-                <a href="assets/docs/CV_GIANTSIOS.pdf" class="btn btn-primary" download>
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                    Download CV (PDF)
-                </a>
+        <section class="section section-alt" id="achievements">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Achievements &amp; Certifications</h2>
+                    <p>Competitions, specialized coursework, and spoken languages.</p>
+                </div>
+                <div class="achievements-list">
+                    <div class="achievement-item">
+                        <svg class="achievement-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+                        <span><strong>Google Hash Code:</strong> 2nd place among 12 UoM teams, top 20% overall in Greece.</span>
+                    </div>
+                    <div class="achievement-item">
+                        <svg class="achievement-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+                        <span><strong>Kaggle Competition:</strong> Top 6% worldwide in Jigsaw Unintended Bias in Toxicity Classification.</span>
+                    </div>
+                    <div class="achievement-item">
+                        <svg class="achievement-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+                        <span><strong>Agentic AI MOOC (Legendary Tier)</strong> &mdash; UC Berkeley, Center for Responsible Decentralized Intelligence, Fall 2025.</span>
+                    </div>
+                    <div class="achievement-item">
+                        <svg class="achievement-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                        <span><strong>Machine Learning in Production</strong> &mdash; DeepLearning.AI via Coursera, May 2023.</span>
+                    </div>
+                    <div class="achievement-item">
+                        <svg class="achievement-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                        <span><strong>Deep Learning Specialization</strong> (5 courses) &mdash; DeepLearning.AI via Coursera, Oct 2020.</span>
+                    </div>
+                    <div class="achievement-item">
+                        <svg class="achievement-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                        <span><strong>Machine Learning</strong> &mdash; Stanford University via Coursera, Nov 2019.</span>
+                    </div>
+                </div>
+                <div class="languages">
+                    <h3>Languages</h3>
+                    <p><strong>Greek:</strong> Native &middot; <strong>English:</strong> C2 / Proficient</p>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
+
+        <section class="section" id="cv">
+            <div class="container">
+                <div class="cv-card">
+                    <div class="cv-copy">
+                        <h2>Curriculum Vitae</h2>
+                        <p>Complete industry experience, doctoral research focus, and academic record in one PDF.</p>
+                    </div>
+                    <a href="assets/docs/CV_GIANTSIOS.pdf" class="btn btn-primary" download>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        Download CV (PDF)
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
 
     <footer class="footer">
         <div class="container">
-            <div class="footer-links">
-                <a href="https://github.com/CoGian" target="_blank" rel="noopener">GitHub</a>
-                <a href="https://www.linkedin.com/in/constantinos-giantsios/" target="_blank" rel="noopener">LinkedIn</a>
-                <a href="mailto:constantinos.giantsios@gmail.com">constantinos.giantsios (at) gmail.com</a>
-                <a href="mailto:k.giantsios@uom.edu.gr">k.giantsios (at) uom.edu.gr</a>
+            <div class="footer-inner">
+                <div class="footer-links">
+                    <a href="https://github.com/CoGian" target="_blank" rel="noopener" class="footer-link">GitHub</a>
+                    <a href="https://www.linkedin.com/in/constantinos-giantsios/" target="_blank" rel="noopener" class="footer-link">LinkedIn</a>
+                    <a href="mailto:constantinos.giantsios@gmail.com" class="footer-link">Work: constantinos.giantsios (at) gmail.com</a>
+                    <a href="mailto:k.giantsios@uom.edu.gr" class="footer-link">Academic: k.giantsios (at) uom.edu.gr</a>
+                    <a href="assets/docs/CV_GIANTSIOS.pdf" class="footer-link" download>CV (PDF)</a>
+                </div>
+                <p class="footer-copy">&copy; 2026 Konstantinos Giantsios</p>
             </div>
-            <p class="footer-copy">&copy; 2026 Konstantinos Giantsios</p>
         </div>
     </footer>
 

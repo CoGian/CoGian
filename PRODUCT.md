@@ -52,7 +52,7 @@ The portfolio presents verified production engineering impact, academic research
 ### Confirmed career, research, and project facts (from updated CV and user-provided bio)
 
 - **Education:**
-  - **PhD Candidate in Large Language Model (LLM) serving**, Department of Applied Informatics, University of Macedonia, Greece (12/2026 – Present). Research interests: LLM serving, low-latency model inference, LLM fine-tuning, LLM evaluation, agentic AI, and retrieval-augmented generation (RAG).
+  - **PhD Candidate in Large Language Model (LLM) serving**, Department of Applied Informatics, University of Macedonia, Greece (12/2026 – Present). Research interests: LLM serving, low-latency inference, model fine-tuning and evaluation, agentic AI, and information retrieval.
   - **MSc in Data and Web Science**, Aristotle University of Thessaloniki (AUTh), 09/2020 – 06/2022, GPA 9.5/10.0. Thesis: *Interpretable Multi-Label Learning in Biomedical Texts* (Grade 9.5/10.0, `https://ikee.lib.auth.gr/record/341020/?ln=en`).
   - **BSc in Applied Informatics**, University of Macedonia (UoM), 09/2016 – 09/2020, GPA 8.4/10.0 (top 9%). Thesis: *Detecting toxic comments and minimising unintentional prejudice using neural networks* (Grade 10.0/10.0).
 - **Professional Experience (6+ years):**

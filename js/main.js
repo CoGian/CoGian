@@ -1,74 +1,111 @@
 (function () {
     'use strict';
 
-    document.addEventListener('touchstart', function() {}, { passive: true });
-
+    var nav = document.getElementById('nav');
     var navToggle = document.getElementById('navToggle');
     var navLinks = document.getElementById('navLinks');
     var navDropdown = document.querySelector('.nav-dropdown');
-    var navDropdownLink = navDropdown ? navDropdown.querySelector('.nav-link') : null;
+    var navDropdownToggle = document.querySelector('.nav-dropdown-toggle');
 
-    function closeMenu() {
-        navLinks.classList.remove('open');
-        navToggle.classList.remove('active');
-        if (navDropdown) navDropdown.classList.remove('open');
+    function setDropdown(open) {
+        if (!navDropdown || !navDropdownToggle) return;
+        navDropdown.classList.toggle('open', open);
+        navDropdownToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+
+    function closeMenu(returnFocus) {
+        if (navLinks && navToggle) {
+            navLinks.classList.remove('open');
+            navToggle.classList.remove('active');
+            navToggle.setAttribute('aria-expanded', 'false');
+        }
+        setDropdown(false);
+        if (returnFocus && navToggle && window.innerWidth <= 768) {
+            navToggle.focus();
+        }
     }
 
     if (navToggle && navLinks) {
         navToggle.addEventListener('click', function () {
-            navLinks.classList.toggle('open');
-            navToggle.classList.toggle('active');
+            var isOpen = navLinks.classList.toggle('open');
+            navToggle.classList.toggle('active', isOpen);
+            navToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+            if (!isOpen) setDropdown(false);
         });
 
-        navLinks.querySelectorAll('.nav-link').forEach(function (link) {
+        navLinks.querySelectorAll('.nav-link, .nav-dropdown-item').forEach(function (link) {
             link.addEventListener('click', function () {
-                if (link.closest('.nav-dropdown')) return;
-                closeMenu();
+                closeMenu(false);
             });
         });
 
-        if (navDropdown && navDropdownLink) {
-            navDropdownLink.addEventListener('click', function (e) {
-                if (window.innerWidth <= 768) {
-                    e.preventDefault();
-                    e.stopPropagation();
-                    navDropdown.classList.toggle('open');
-                }
+        if (navDropdown && navDropdownToggle) {
+            navDropdownToggle.addEventListener('click', function (e) {
+                e.preventDefault();
+                e.stopPropagation();
+                setDropdown(!navDropdown.classList.contains('open'));
             });
         }
 
         document.addEventListener('click', function (e) {
             if (!navToggle.contains(e.target) && !navLinks.contains(e.target)) {
-                closeMenu();
+                closeMenu(false);
+            }
+        });
+
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') {
+                var wasDropdownOpen = navDropdown && navDropdown.classList.contains('open');
+                var wasMenuOpen = navLinks.classList.contains('open');
+                if (wasDropdownOpen && !wasMenuOpen && navDropdownToggle) {
+                    setDropdown(false);
+                    navDropdownToggle.focus();
+                } else if (wasMenuOpen) {
+                    closeMenu(true);
+                }
             }
         });
     }
 
-    var fadeEls = document.querySelectorAll('.fade-in');
-
-    if ('IntersectionObserver' in window && fadeEls.length > 0) {
-        var observer = new IntersectionObserver(function (entries) {
-            entries.forEach(function (entry) {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                    observer.unobserve(entry.target);
-                }
-            });
-        }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
-
-        fadeEls.forEach(function (el) { observer.observe(el); });
-    } else if (fadeEls.length > 0) {
-        fadeEls.forEach(function (el) { el.classList.add('visible'); });
+    if (nav) {
+        var onScrollNav = function () {
+            nav.classList.toggle('nav-scrolled', window.scrollY > 10);
+        };
+        onScrollNav();
+        window.addEventListener('scroll', onScrollNav, { passive: true });
     }
 
-    var nav = document.getElementById('nav');
-    if (nav) {
-        window.addEventListener('scroll', function () {
-            if (window.scrollY > 10) {
-                nav.style.boxShadow = '0 2px 20px rgba(0,0,0,0.06)';
-            } else {
-                nav.style.boxShadow = 'none';
-            }
-        }, { passive: true });
+    /* Scroll-spy only on root page where static aria-current="page" is absent */
+    var isProjectSubpage = Boolean(document.querySelector('.nav-link[aria-current="page"]'));
+    if (!isProjectSubpage && 'IntersectionObserver' in window) {
+        var spyIds = ['experience', 'projects', 'education', 'skills', 'cv'];
+        var spyLinks = {};
+        spyIds.forEach(function (id) {
+            var link = document.querySelector('.nav-links a[href="#' + id + '"]');
+            if (link) spyLinks[id] = link;
+        });
+
+        var setActiveSpy = function (activeId) {
+            Object.keys(spyLinks).forEach(function (id) {
+                if (id === activeId) {
+                    spyLinks[id].setAttribute('aria-current', 'location');
+                } else {
+                    spyLinks[id].removeAttribute('aria-current');
+                }
+            });
+        };
+
+        var spyObserver = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                    setActiveSpy(entry.target.id);
+                }
+            });
+        }, { rootMargin: '-35% 0px -55% 0px', threshold: 0 });
+
+        spyIds.forEach(function (id) {
+            var el = document.getElementById(id);
+            if (el) spyObserver.observe(el);
+        });
     }
 })();
