@@ -53,7 +53,7 @@
         <p class="hero-subtitle" style="font-size:1.5rem;font-weight:600;color:#FFFFFF;margin:-0.5rem 0 1rem;">Carb &amp; Insulin Calc</p>
         <p class="tagline">The private, offline carb calculator with custom insulin ratio math. Your data, your device, your numbers.</p>
         <div class="hero-badges">
-            <span class="badge badge-version">v0.19.13</span>
+            <span class="badge badge-version">v0.19.14</span>
             <span class="badge badge-platform">Android</span>
             <span class="badge badge-platform">10 Languages</span>
             <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener" class="badge badge-platform" style="background:rgba(247,224,138,0.15);border-color:rgba(247,224,138,0.25);color:var(--naples-yellow);">CC BY-NC-SA 4.0</a>
@@ -195,6 +195,15 @@
             </div>
             <div class="changelog" id="changelogContainer">
                 <div class="changelog-entry">
+<div class="changelog-version"><h3>v0.19.14</h3><span class="changelog-date">26 Dec 2026</span></div>
+<ul class="changelog-changes">
+<li>**Accessibility &amp; Contrast:** Fixed Light Mode `NeptuneDark` contrast on live carb results, tally badges, History final bolus readout, and Tutorial Finish button; fixed Light Mode `WelcomeDaysCard` and Splash `&quot;MININIO&quot;` contrast; added high-contrast `DarkError`, `DarkChartTeal`, and `LightBolusGold` tokens; added TalkBack labels, chart/row accessibility semantics, overlay focus isolation, `48dp` touch targets, and runtime `LocalReduceMotion` support.</li>
+<li>**UI &amp; UX:** Simplified Home `Health Trends` toggles (`SingleChoiceSegmentedButtonRow` + tonal `Per Entry / Per Day` pill strip), colored `Avg Glucose (7d)` in neutral brand ink, rebuilt `TopFoodsBarChart` in Compose for full food names, aligned `FrequencyBarChart` to prevent left-bar clipping, added tonal `Nov 2026` DatePicker chip on History, unified Settings Theme toggles and calm Help rows, added Setup Wizard step validation and Back navigation on Steps 2–3, styled `Import CSV` neutrally with localized `g`/`pcs` fallbacks, and added `adaptiveMaxWidth` (`680dp`) wide-screen guardrails with `imePadding()` in Settings.</li>
+<li>**Fixes:** Fixed `CorrectionsCard` meal-button double-highlight when two meals share a divisor (`selectedMealTime`), prevented Settings numeric edits from being dropped on Back, synced per-app locales via `AppLocalesMetadataHolderService` (`autoStoreLocales=&quot;true&quot;`) respecting Android 13+ System Settings, refreshed History `todayStr` on resume, and corrected FAQ &amp; Tutorial glucose formula copy (`Baseline` vs `Threshold`, `&gt;=` wording, and Step 6 example) across all 10 languages.</li>
+<li>**Performance &amp; Tooling:** Removed `runBlocking` from `MainActivity`, removed artificial `800ms` splash delay, moved CSV export and startup backfill/signature checks off the main thread with a `backfillReady` gate, hoisted `Canvas` `Paint`/`Path` allocations out of draw passes, bounded inline Computation search rendering, and updated Kotlin Compose Plugin to `2.4.20` and Gradle to `9.7.1`.</li>
+</ul>
+</div>
+<div class="changelog-entry">
 <div class="changelog-version"><h3>v0.19.13</h3><span class="changelog-date">13 Sep 2026</span></div>
 <ul class="changelog-changes">
 <li>Rename: Meal insulin &quot;dividers&quot; are now called &quot;divisors&quot; in Settings, the setup wizard, tutorial, and help — in all 10 languages, matching the glucose divisor terminology.</li>
@@ -841,7 +850,7 @@
         <div class="container">
             <div class="section-header fade-in">
                 <h2>Privacy Policy</h2>
-                <p>Last updated: 13 Sep 2026</p>
+                <p>Last updated: 26 Dec 2026</p>
             </div>
             <div class="privacy-content fade-in">
                 <h4>Privacy Policy</h4>
@@ -887,7 +896,7 @@
                 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" class="footer-link" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>
             </div>
             <p class="footer-info">
-                &copy; 2025–2026 <a href="https://cogian.github.io/CoGian/" target="_blank" rel="noopener">Konstantinos Giantsios</a> &mdash; Version <span>0.19.13</span>
+                &copy; 2025–2026 <a href="https://cogian.github.io/CoGian/" target="_blank" rel="noopener">Konstantinos Giantsios</a> &mdash; Version <span>0.19.14</span>
             </p>
         </div>
     </footer>
