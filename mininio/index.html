@@ -53,7 +53,7 @@
         <p class="hero-subtitle" style="font-size:1.5rem;font-weight:600;color:#FFFFFF;margin:-0.5rem 0 1rem;">Carb &amp; Insulin Calc</p>
         <p class="tagline">The private, offline carb calculator with custom insulin ratio math. Your data, your device, your numbers.</p>
         <div class="hero-badges">
-            <span class="badge badge-version">v0.19.14</span>
+            <span class="badge badge-version">v0.20.0</span>
             <span class="badge badge-platform">Android</span>
             <span class="badge badge-platform">10 Languages</span>
             <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener" class="badge badge-platform" style="background:rgba(247,224,138,0.15);border-color:rgba(247,224,138,0.25);color:var(--naples-yellow);">CC BY-NC-SA 4.0</a>
@@ -195,6 +195,14 @@
             </div>
             <div class="changelog" id="changelogContainer">
                 <div class="changelog-entry">
+<div class="changelog-version"><h3>v0.20.0</h3><span class="changelog-date">27 Dec 2026</span></div>
+<ul class="changelog-changes">
+<li>**Clinical Safety Guardrails:** Added blood glucose range validation (`20–600 mg/dL`), live and result-card hypoglycemia (`≤ 70 mg/dL`) and hyperglycemia (`≥ 250 mg/dL`) warning banners, and matching safety warnings in copied summaries from both Calculation and History. Hypoglycemia readings (`≤ 70 mg/dL`) always skip correction insulin even if a lower custom threshold is configured, and display `≤ 70` instead of `&lt; threshold` across all 10 languages.</li>
+<li>**Carb &amp; Dose Limits:** Added a `500 g` per-item carbohydrate cap, a high-dose warning banner above `15 U`, and a hard block above `50 U` total calculated dose across all 10 languages.</li>
+<li>**Fixes &amp; Tooling:** Guarded against stale in-flight final calculations after edits or Clear, and upgraded Android Gradle Plugin to `9.5.3`.</li>
+</ul>
+</div>
+<div class="changelog-entry">
 <div class="changelog-version"><h3>v0.19.14</h3><span class="changelog-date">26 Dec 2026</span></div>
 <ul class="changelog-changes">
 <li>**Accessibility &amp; Contrast:** Fixed Light Mode `NeptuneDark` contrast on live carb results, tally badges, History final bolus readout, and Tutorial Finish button; fixed Light Mode `WelcomeDaysCard` and Splash `&quot;MININIO&quot;` contrast; added high-contrast `DarkError`, `DarkChartTeal`, and `LightBolusGold` tokens; added TalkBack labels, chart/row accessibility semantics, overlay focus isolation, `48dp` touch targets, and runtime `LocalReduceMotion` support.</li>
@@ -850,7 +858,7 @@
         <div class="container">
             <div class="section-header fade-in">
                 <h2>Privacy Policy</h2>
-                <p>Last updated: 26 Dec 2026</p>
+                <p>Last updated: 27 Dec 2026</p>
             </div>
             <div class="privacy-content fade-in">
                 <h4>Privacy Policy</h4>
@@ -896,7 +904,7 @@
                 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" class="footer-link" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>
             </div>
             <p class="footer-info">
-                &copy; 2025–2026 <a href="https://cogian.github.io/CoGian/" target="_blank" rel="noopener">Konstantinos Giantsios</a> &mdash; Version <span>0.19.14</span>
+                &copy; 2025–2026 <a href="https://cogian.github.io/CoGian/" target="_blank" rel="noopener">Konstantinos Giantsios</a> &mdash; Version <span>0.20.0</span>
             </p>
         </div>
     </footer>
