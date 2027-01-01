@@ -53,7 +53,7 @@
         <p class="hero-subtitle" style="font-size:1.5rem;font-weight:600;color:#FFFFFF;margin:-0.5rem 0 1rem;">Carb &amp; Insulin Calc</p>
         <p class="tagline">The private, offline carb calculator with custom insulin ratio math. Your data, your device, your numbers.</p>
         <div class="hero-badges">
-            <span class="badge badge-version">v0.20.0</span>
+            <span class="badge badge-version">v0.21.0</span>
             <span class="badge badge-platform">Android</span>
             <span class="badge badge-platform">10 Languages</span>
             <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener" class="badge badge-platform" style="background:rgba(247,224,138,0.15);border-color:rgba(247,224,138,0.25);color:var(--naples-yellow);">CC BY-NC-SA 4.0</a>
@@ -195,6 +195,15 @@
             </div>
             <div class="changelog" id="changelogContainer">
                 <div class="changelog-entry">
+<div class="changelog-version"><h3>v0.21.0</h3><span class="changelog-date">1 Jan 2027</span></div>
+<ul class="changelog-changes">
+<li>**Zero-Shadow Tonal Redesign:** Modernized all Jetpack Compose screens with flat tonal surface tiers (`background` → `surfaceContainerLow` → `surfaceContainer` → `surfaceContainerHigh`), crisp `1dp` subtle borders, and zero drop shadows while preserving 100% of the Rhino &amp; Naples color palette.</li>
+<li>**Grouped Containers &amp; Pill Controls:** Grouped related rows in Settings, FAQ, search results, meal tally, and the virtualized Nutrition Table inside `20dp` inset containers without opaque dividers. Updated buttons, search bars, chips, unit badges, toggles, and the Nutrition Table FAB to `CircleShape`, and introduced `48dp` circular quick-action buttons (`Clear`, `Copy All`, `Import`, `Export`) with concise labels underneath.</li>
+<li>**Bottom Sheets &amp; Full-Screen Setup:** Converted confirmation, alert, and Add/Edit Food dialogs into full-bleed `ModalBottomSheet`s with `24dp` top corners and full-width pill CTAs pinned above the gesture bar, and upgraded the 3-step Setup Wizard to a full-screen tonal onboarding flow.</li>
+<li>**Edge-to-Edge, Typography &amp; Motion:** Adopted `enableEdgeToEdge()` with translucent pill-indicator bottom navigation and proper `innerPadding`/`imePadding` inset passthrough across all tabs; promoted hero figures (Days Tracked and Final Insulin) to `44sp` bold tabular numerals (`tnum`), standardized non-bouncy spring motion (`animateContentSize`, `animateItem`, `0.97f` press scale) honoring Reduce Motion, and hardened single-line truncation and `200%` font-scale resilience.</li>
+</ul>
+</div>
+<div class="changelog-entry">
 <div class="changelog-version"><h3>v0.20.0</h3><span class="changelog-date">27 Dec 2026</span></div>
 <ul class="changelog-changes">
 <li>**Clinical Safety Guardrails:** Added blood glucose range validation (`20–600 mg/dL`), live and result-card hypoglycemia (`≤ 70 mg/dL`) and hyperglycemia (`≥ 250 mg/dL`) warning banners, and matching safety warnings in copied summaries from both Calculation and History. Hypoglycemia readings (`≤ 70 mg/dL`) always skip correction insulin even if a lower custom threshold is configured, and display `≤ 70` instead of `&lt; threshold` across all 10 languages.</li>
@@ -858,7 +867,7 @@
         <div class="container">
             <div class="section-header fade-in">
                 <h2>Privacy Policy</h2>
-                <p>Last updated: 27 Dec 2026</p>
+                <p>Last updated: 1 Jan 2027</p>
             </div>
             <div class="privacy-content fade-in">
                 <h4>Privacy Policy</h4>
@@ -904,7 +913,7 @@
                 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" class="footer-link" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>
             </div>
             <p class="footer-info">
-                &copy; 2025–2026 <a href="https://cogian.github.io/CoGian/" target="_blank" rel="noopener">Konstantinos Giantsios</a> &mdash; Version <span>0.20.0</span>
+                &copy; 2025–2026 <a href="https://cogian.github.io/CoGian/" target="_blank" rel="noopener">Konstantinos Giantsios</a> &mdash; Version <span>0.21.0</span>
             </p>
         </div>
     </footer>
